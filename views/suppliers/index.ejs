@@ -1,0 +1,13 @@
+<%- include('../partials/header') %>
+<h2>Suppliers</h2>
+<a href="/suppliers/new">Add Supplier</a>
+<ul>
+  <% suppliers.forEach(s => { %>
+    <li>
+      <%= s.name %> - <%= s.address %> - <%= s.phone %>
+      [<a href="/suppliers/edit/<%= s._id %>">Edit</a>]
+      [<a href="/suppliers/delete/<%= s._id %>">Delete</a>]
+    </li>
+  <% }) %>
+</ul>
+<%- include('../partials/footer') %>
